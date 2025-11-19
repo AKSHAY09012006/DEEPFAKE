@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Inference" type="PythonConfigurationType" factoryName="Python">
+    <option name="INTERPRETER_OPTIONS" value="" />
+    <option name="PARENT_ENVS" value="true" />
+    <module name="deepfake_project_full" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/inference.py" />
+    <option name="PARAMETERS" value="--faces_dir $PROJECT_DIR$/data/faces --out $PROJECT_DIR$/results/report.json --device cpu" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="ENVS" />
+    <option name="SDK_HOME" value="$PROJECT_DIR$/venv/bin/python" />
+  </configuration>
+</component>

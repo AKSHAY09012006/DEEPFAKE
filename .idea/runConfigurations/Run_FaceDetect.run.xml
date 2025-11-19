@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="FaceDetect" type="PythonConfigurationType" factoryName="Python">
+    <option name="INTERPRETER_OPTIONS" value="" />
+    <option name="PARENT_ENVS" value="true" />
+    <module name="deepfake_project_full" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/face_detect.py" />
+    <option name="PARAMETERS" value="--video $PROJECT_DIR$/data/raw_videos/demo.mp4 --frames_dir $PROJECT_DIR$/data/frames --faces_dir $PROJECT_DIR$/data/faces --fps 3" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="ENVS" />
+    <option name="SDK_HOME" value="$PROJECT_DIR$/venv/bin/python" />
+  </configuration>
+</component>

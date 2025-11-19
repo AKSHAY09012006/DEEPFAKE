@@ -1,0 +1,16 @@
+torch
+torchvision
+opencv-python
+mtcnn
+streamlit
+transformers
+librosa
+numpy
+pandas
+matplotlib
+Pillow
+tqdm
+scikit-learn
+requests
+yt-dlp
+facenet-pytorch
